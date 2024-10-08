@@ -12,6 +12,8 @@ Log in to the AWS Management Console.
 * Region: Choose your preferred AWS region.
 * Uncheck Block all public access to allow public access to the website.
 * Click Create bucket.
+<img width="1438" alt="Screenshot 2024-10-08 at 7 47 42 AM" src="https://github.com/user-attachments/assets/865db3b7-9be4-4924-ad24-c3fd366b6807">
+
 
 <img width="1440" alt="Screenshot 2024-10-08 at 7 47 51 AM" src="https://github.com/user-attachments/assets/ef323d09-5de0-4a80-87ec-b105ef63d83a">
 
