@@ -12,14 +12,17 @@ Log in to the AWS Management Console.
 * Region: Choose your preferred AWS region.
 * Uncheck Block all public access to allow public access to the website.
 * Click Create bucket.
-Screenshot: Bucket Creation
+
+<img width="1440" alt="Screenshot 2024-10-08 at 7 47 51 AM" src="https://github.com/user-attachments/assets/ef323d09-5de0-4a80-87ec-b105ef63d83a">
+
 
 ## Uploading Website Files
 * Navigate to your newly created bucket (projectpart3bigbites).
 * Click on the Upload button.
 * Drag and drop your website files (HTML, CSS, JavaScript) or use the Add files button to select them.
 * Click Upload to complete the process.
- Screenshot: Uploading Files
+
+<img width="1437" alt="Screenshot 2024-10-08 at 7 55 46 AM" src="https://github.com/user-attachments/assets/4e32e84e-ecbf-4c02-9151-f68ce3eb414f">
 
 ## Configuring Static Website Hosting
 * In your S3 bucket, go to the Properties tab.
@@ -27,7 +30,11 @@ Screenshot: Bucket Creation
 * Select Use this bucket to host a website.
 * Enter home.html as the Index document.
 * Click Save changes.
-Screenshot: Static Website Hosting Configuration
+
+<img width="1436" alt="Screenshot 2024-10-08 at 7 56 53 AM" src="https://github.com/user-attachments/assets/9e663ba3-23a8-4407-a9c0-4457d26a44b2">
+
+<img width="1440" alt="Screenshot 2024-10-08 at 7 57 00 AM" src="https://github.com/user-attachments/assets/92760525-12eb-458f-bda1-92306d10d48b">
+
 
 ## Setting Bucket Permissions
 * Navigate to the Permissions tab.
@@ -53,16 +60,23 @@ Screenshot: Static Website Hosting Configuration
 
 Click Save to apply the policy.
 
-Screenshot: Bucket Policy Configuration
+<img width="1414" alt="Screenshot 2024-10-08 at 7 57 38 AM" src="https://github.com/user-attachments/assets/9cae31a2-0d66-4eea-80c8-7d3981f3bc7d">
+
+<img width="1429" alt="Screenshot 2024-10-08 at 7 57 56 AM" src="https://github.com/user-attachments/assets/b5d5b008-b88a-4b6e-92c7-5d53a604c14f">
 
 ## Accessing Your Website
+
+Visit the properties tab and scroll down to see Static website hosting menu. You can see url at the bottom
+
+<img width="1430" alt="Screenshot 2024-10-08 at 7 59 02 AM" src="https://github.com/user-attachments/assets/b6b625e7-1118-4ade-b93c-86eb4f978591">
 
 Construct the URL to access your website: `http://projectpart3bigbites.s3-website-<your-region>.amazonaws.com`
 Replace `<your-region>` with the actual region of your S3 bucket.
 
+
 Open the URL in a web browser to view your website.
 
-Screenshot: Accessing the Website
+<img width="1434" alt="Screenshot 2024-10-08 at 8 00 43 AM" src="https://github.com/user-attachments/assets/e2af337d-e803-4e4a-a467-604b397506a2">
 
 Cost Analysis
 Amazon S3 Pricing: Hosting a static website on S3 is generally cost-effective. You pay for:
