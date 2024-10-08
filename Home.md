@@ -93,6 +93,43 @@ Open the URL in a web browser to view your website. My website URL http://projec
 * Review AWS Pricing Calculator for precise estimates.
 
 
+# Special Issue 2: Rebooting an Instance and IP Address Change
+
+When you reboot an EC2 instance, its public IP address changes. This can cause issues if you're running a service that needs to be accessed using a consistent URL. The following options can help resolve this:
+
+## Solution: Elastic IP Address
+
+### Elastic IP (EIP):
+
+Elastic IP addresses are static IP addresses that you can associate with an EC2 instance. Unlike a standard public IP, the Elastic IP remains the same even if the instance is stopped and restarted.
+
+**To assign an Elastic IP:**
+* Go to the EC2 dashboard.
+* Under Network & Security, choose Elastic IPs.
+* Allocate a new Elastic IP.
+* Associate it with your EC2 instance.
+* Documentation link: Elastic IP Addresses.
+
+### DNS and Route 53:
+
+Another option is to use a domain name (DNS) service like AWS Route 53. With this, even if the public IP changes, you can configure the domain to point to the new IP dynamically.
+
+**Steps:**
+
+* Set up a domain in Route 53.
+* Configure DNS records to point to your EC2 instance.
+* Use AWS CLI or APIs to update the DNS record if the IP changes.
+
+## ### Costs Involved:
+
+**Elastic IP cost:** Elastic IPs are free as long as they are associated with a running instance. However, if you allocate an Elastic IP but don’t associate it with any instance, AWS charges a small fee.
+
+**DNS via Route 53: **AWS charges for hosted zones and queries. The costs depend on how many queries are made to your DNS.
+
+### Can This Be Done in the Learner Lab Environment?
+
+In AWS Learner Lab environments, some functionalities such as Elastic IPs may not be fully available due to account restrictions. It’s worth checking your permissions and AWS free tier limits before proceeding.
+
 ## Video Documentation
 
 * A YouTube video documenting the entire setup process will be created. It will include:
