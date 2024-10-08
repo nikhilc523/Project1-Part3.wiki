@@ -80,17 +80,7 @@ Open the URL in a web browser to view your website. My website URL http://projec
 
 <img width="1434" alt="Screenshot 2024-10-08 at 8 00 43 AM" src="https://github.com/user-attachments/assets/e2af337d-e803-4e4a-a467-604b397506a2">
 
-## Cost Analysis
 
-### Amazon S3 Pricing: Hosting a static website on S3 is generally cost-effective. You pay for:
-
-* Storage used by your files.
-* Data transfer costs (inbound data is free, but outbound data may incur charges).
-* Requests made to retrieve your files.
-* Cost Calculation:
-* Estimate your expected storage size (e.g., 1 GB).
-* Calculate the estimated number of requests (e.g., 10,000 GET requests).
-* Review AWS Pricing Calculator for precise estimates.
 
 
 # Special Issue 2: Rebooting an Instance and IP Address Change
