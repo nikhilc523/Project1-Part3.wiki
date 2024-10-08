@@ -94,6 +94,7 @@ When you reboot an EC2 instance, its public IP address changes. This can cause i
 Elastic IP addresses are static IP addresses that you can associate with an EC2 instance. Unlike a standard public IP, the Elastic IP remains the same even if the instance is stopped and restarted.
 
 **To assign an Elastic IP:**
+
 * Go to the EC2 dashboard.
 * Under Network & Security, choose Elastic IPs.
 * Allocate a new Elastic IP.
@@ -110,11 +111,11 @@ Another option is to use a domain name (DNS) service like AWS Route 53. With thi
 * Configure DNS records to point to your EC2 instance.
 * Use AWS CLI or APIs to update the DNS record if the IP changes.
 
-## ### Costs Involved:
+ ### Costs Involved:
 
 **Elastic IP cost:** Elastic IPs are free as long as they are associated with a running instance. However, if you allocate an Elastic IP but don’t associate it with any instance, AWS charges a small fee.
 
-**DNS via Route 53: **AWS charges for hosted zones and queries. The costs depend on how many queries are made to your DNS.
+**DNS via Route 53**: AWS charges for hosted zones and queries. The costs depend on how many queries are made to your DNS.
 
 ### Can This Be Done in the Learner Lab Environment?
 
