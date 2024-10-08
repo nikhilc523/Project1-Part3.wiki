@@ -37,6 +37,7 @@ Screenshot: Static Website Hosting Configuration
   `"Version": "2012-10-17",`
 
   `"Statement": [`
+
     `{`
       `"Sid": "PublicReadGetObject",`
       `"Effect": "Allow",`
@@ -44,7 +45,9 @@ Screenshot: Static Website Hosting Configuration
       `"Action": "s3:GetObject",`
       `"Resource": "arn:aws:s3:::projectpart3bigbites/*"`
     `}`
+
   `]`
+
 `}`
 
 Click Save to apply the policy.
