@@ -95,12 +95,13 @@ Open the URL in a web browser to view your website.
 
 ## Video Documentation
 
-* * A YouTube video documenting the entire setup process will be created. It will include:
-* * A walkthrough of creating the S3 bucket.
+* A YouTube video documenting the entire setup process will be created. It will include:
+* A walkthrough of creating the S3 bucket.
 * Uploading files.
 * Configuring static website hosting.
 * Accessing the final website.
-Insert link to YouTube video here
+
+Access video here: https://youtu.be/BNpjOVhNAK8
 
 ## Conclusion
 
