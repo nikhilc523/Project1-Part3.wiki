@@ -76,7 +76,7 @@ Construct the URL to access your website: `http://projectpart3bigbites.s3-websit
 Replace `<your-region>` with the actual region of your S3 bucket.
 
 
-Open the URL in a web browser to view your website.
+Open the URL in a web browser to view your website. My website URL http://projectpart3bigbites.s3-website-us-east-1.amazonaws.com/Project1/home.html
 
 <img width="1434" alt="Screenshot 2024-10-08 at 8 00 43 AM" src="https://github.com/user-attachments/assets/e2af337d-e803-4e4a-a467-604b397506a2">
 
