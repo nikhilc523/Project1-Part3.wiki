@@ -35,6 +35,7 @@ Screenshot: Static Website Hosting Configuration
 
 `{`
   `"Version": "2012-10-17",`
+
   `"Statement": [`
     `{`
       `"Sid": "PublicReadGetObject",`
